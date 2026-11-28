@@ -4,6 +4,19 @@
 
 For your first install, download the **Friends ZIP** above. `meter-update.zip` updates an existing installation. The GitHub source archives do not contain the ready-to-run meter.
 
+## Overlay screenshots
+
+Sample fight in v1.0.1.
+
+**Solo** shows your damage and DPS.
+
+![Solo overlay showing 6.10M personal damage and 55.4K DPS](solo.png)
+
+**Party** shows combined DPS at the top and damage and DPS for each member below. The **YOU** badge marks your row.
+
+![Party overlay showing 153.5K combined DPS and six ranked members](party.png)
+
+
 ## First-time setup
 
 1. On **Windows 10 or 11 (64-bit)**, install [Npcap from its official site](https://npcap.com/#download). It provides the capture driver. You do not need a separate Python or Wireshark installation.
