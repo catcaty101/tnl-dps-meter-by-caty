@@ -1,2 +1,19 @@
-# tnl-dps-meter-by-caty
-tnl dps meter by caty
+# Throne & Liberty DPS Meter by Caty
+
+**[Download the full Windows meter (TL-Meter-Friends-v1.0.1.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.1/TL-Meter-Friends-v1.0.1.zip)**
+
+For your first install, download the **Friends ZIP** above. `meter-update.zip` updates an existing installation. The GitHub source archives do not contain the ready-to-run meter.
+
+## First-time setup
+
+1. On **Windows 10 or 11 (64-bit)**, install [Npcap from its official site](https://npcap.com/#download). It provides the capture driver. You do not need a separate Python or Wireshark installation.
+2. Download the Friends ZIP, right-click it in File Explorer, and select **Extract All**. Choose a permanent, writable folder such as `Documents\TL DPS Meter`.
+3. Open the extracted **Meter** folder and double-click **TL DPS Realtime.exe**. Approve the Windows administrator prompt if it appears. Keep the executable with its included folders.
+4. Start the meter **before entering your character** in Throne & Liberty. Confirm your exact in-game character name if prompted. For the first run, leave **Settings → Other settings → Game network adapter** on **Automatic**.
+5. To test, click **Start** on the overlay and attack a training dummy for a few seconds. Click **Stop** if the meter is still recording, then **Details** to see your damage and skills. For automatic recording, right-click the meter icon in the Windows system tray and enable **Auto-start** and **Auto-stop**.
+
+If the status stays on **Identifying character**, change maps or re-enter your character with the meter running. If you hide the overlay, right-click the tray icon and choose **Show meter**.
+
+## Getting updates
+
+The meter checks GitHub on startup. To check manually, right-click the tray icon and click **Updates**. When it says **ready - installs on exit**, choose **Exit** from the tray. Wait for `Meter\.meter-update\status.txt` to show **Installed** before reopening the same executable. The **×** on the overlay only hides it.
