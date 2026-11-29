@@ -1,6 +1,6 @@
 # Throne & Liberty DPS Meter by Caty
 
-**[Download the full Windows meter (TL-Meter-Friends-v1.0.8.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.8/TL-Meter-Friends-v1.0.8.zip)**
+**[Download the full Windows meter (TL-Meter-Friends-v1.0.9.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.9/TL-Meter-Friends-v1.0.9.zip)**
 
 For your first install, download the **Friends ZIP** above. `meter-update.zip` updates an existing installation. The GitHub source archives do not contain the ready-to-run meter.
 
@@ -23,7 +23,7 @@ Sample fight in v1.0.1.
 2. Download the Friends ZIP, right-click it in File Explorer, and select **Extract All**. Choose a permanent, writable folder such as `Documents\TL DPS Meter`.
 3. Open the extracted **Meter** folder and double-click **TL DPS Realtime.exe**. Approve the Windows administrator prompt if it appears. Keep the executable with its included folders.
 4. Start the meter **before entering your character** in Throne & Liberty. Confirm your exact in-game character name if prompted. For the first run, leave **Settings → Other settings → Game network adapter** on **Automatic**.
-5. To test, click **Start** on the overlay and attack a training dummy for a few seconds. Click **Stop** if the meter is still recording, then **Details** to see your damage and skills. For automatic recording, right-click the meter icon in the Windows system tray and enable **Auto-start** and **Auto-stop**.
+5. To test, click the **▶ Start** icon on the overlay and attack a training dummy for a few seconds. Click the **red stop square** if the meter is still recording, then the **Details** chart icon to see your damage and skills. For automatic recording, right-click the meter icon in the Windows system tray and enable **Auto-start** and **Auto-stop**.
 
 If the status stays on **Identifying character**, change maps or re-enter your character with the meter running. If you hide the overlay, right-click the tray icon and choose **Show meter**.
 
