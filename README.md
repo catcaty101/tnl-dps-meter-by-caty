@@ -1,6 +1,6 @@
 # Throne & Liberty DPS Meter by Caty
 
-**[Download the full Windows meter (TL-Meter-Friends-v1.0.9.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.9/TL-Meter-Friends-v1.0.9.zip)**
+**[Download the full Windows meter (TL-Meter-Friends-v1.0.10.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.10/TL-Meter-Friends-v1.0.10.zip)**
 
 For your first install, download the **Friends ZIP** above. `meter-update.zip` updates an existing installation. The GitHub source archives do not contain the ready-to-run meter.
 
