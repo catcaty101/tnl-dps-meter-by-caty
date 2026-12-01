@@ -1,8 +1,16 @@
 # Throne & Liberty DPS Meter by Caty
 
-**[Download the full Windows meter (TL-Meter-Friends-v1.0.12.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.12/TL-Meter-Friends-v1.0.12.zip)**
+**[Download the full Windows meter (TL-Meter-Friends-v1.0.15.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.15/TL-Meter-Friends-v1.0.15.zip)**
 
 For your first install, download the **Friends ZIP** above. `meter-update.zip` updates an existing installation. The GitHub source archives do not contain the ready-to-run meter.
+
+## What's new in v1.0.15
+
+- Open the clock icon on the overlay to see solo and party fights in one history. Select a fight and open **Member skills** for its skill breakdown and icons.
+- The overlay switches between solo and party views as the meter detects your group. New Party profiles start with **Party-wide auto-start / stop** enabled.
+- Choose which monitor shows the overlay. Fight history and Member skills follow the selected overlay style.
+
+[Read the v1.0.15 release notes](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/tag/v1.0.15) · [Find the latest release](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/latest)
 
 ## Overlay screenshots
 
