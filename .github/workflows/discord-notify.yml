@@ -1,18 +1,23 @@
 name: Notify Discord
+
 on:
-push:
-branches: [main]
+  release:
+    types: [published]
+
+permissions: {}
+
 jobs:
-notify:
-runs-on: ubuntu-latest
-steps:
-- name: Post update message to Discord
-env:
-WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-NAME: ${{ github.event.repository.name }}
-REPO_URL: ${{ github.server_url }}/${{ github.repository }}
-run: |
-curl -sS -H "Content-Type: application/json" \
--d "{\"content\": \"**${NAME}** has a new update! Download it
-here: ${REPO_URL}\"}" \
-"$WEBHOOK"
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Announce release on Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          VERSION: ${{ github.event.release.tag_name }}
+          RELEASE_URL: ${{ github.event.release.html_url }}
+        shell: bash
+        run: |
+          jq -n --arg text "TL DPS Meter $VERSION is out! Download it here: $RELEASE_URL" \
+            '{content: $text, allowed_mentions: {parse: []}}' |
+            curl --fail --silent --show-error --output /dev/null \
+              --header 'Content-Type: application/json' --data-binary @- "$WEBHOOK"
