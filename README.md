@@ -1,16 +1,16 @@
 # Throne & Liberty DPS Meter by Caty
 
-**[Download the full Windows meter (TL-Meter-Friends-v1.0.19.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.19/TL-Meter-Friends-v1.0.19.zip)**
+**[Download the full Windows meter (TL-Meter-Friends-v1.0.20.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.20/TL-Meter-Friends-v1.0.20.zip)**
 
 For your first install, download the **Friends ZIP** above. `meter-update.zip` updates an existing installation. The GitHub source archives do not contain the ready-to-run meter.
 
-## What's new in v1.0.19
+## What's new in v1.0.20
 
-- The updater uses GitHub’s public release download links.
-- A temporary connection failure gets one retry, and the tray shows clearer errors with details in `.meter-update/check.log`.
-- The update still verifies the publisher signature and ZIP hash before installing on exit.
+- Automatic Solo, Party, and Raid profiles, with support for up to 12 raid contributors.
+- Clearer group detection status and fixes for switching back to Solo after leaving.
+- Compact Combat Details with optional columns and consistent overlay and details colors.
 
-[Read the v1.0.19 release notes](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/tag/v1.0.19) · [Find the latest release](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/latest)
+[Read the v1.0.20 release notes](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/tag/v1.0.20) · [Find the latest release](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/latest)
 
 ## Overlay screenshots
 
@@ -39,4 +39,4 @@ If the status stays on **Identifying character**, change maps or re-enter your c
 
 The meter checks GitHub on startup. To check manually, right-click the tray icon and click **Updates**. When it says **ready - installs on exit**, choose **Exit** from the tray. Wait for `Meter\.meter-update\status.txt` to show **Installed** before reopening the same executable. The **×** on the overlay only hides it.
 
-If the old updater shows a 403 error, exit the meter, download and extract [`meter-update.zip`](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.19/meter-update.zip), and run **Update Meter.cmd**. Select your existing **Meter** folder to keep your settings and saved fights.
+If the old updater shows a 403 error, exit the meter, download and extract [`meter-update.zip`](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.20/meter-update.zip), and run **Update Meter.cmd**. Select your existing **Meter** folder to keep your settings and saved fights.
