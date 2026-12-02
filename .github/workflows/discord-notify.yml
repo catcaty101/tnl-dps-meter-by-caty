@@ -1,6 +1,7 @@
 name: Notify Discord
 
 on:
+  workflow_dispatch:
   release:
     types: [published]
 
@@ -17,7 +18,11 @@ jobs:
           RELEASE_URL: ${{ github.event.release.html_url }}
         shell: bash
         run: |
-          jq -n --arg text "TL DPS Meter $VERSION is out! Download it here: $RELEASE_URL" \
+          message="TL DPS Meter $VERSION is out! Download it here: $RELEASE_URL"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            message="Test from TL DPS Meter: Discord release notifications are working."
+          fi
+          jq -n --arg text "$message" \
             '{content: $text, allowed_mentions: {parse: []}}' |
             curl --fail --silent --show-error --output /dev/null \
               --header 'Content-Type: application/json' --data-binary @- "$WEBHOOK"
