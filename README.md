@@ -1,15 +1,16 @@
 # Throne & Liberty DPS Meter by Caty
 
-**[Download the full Windows meter (TL-Meter-Friends-v1.0.16.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.16/TL-Meter-Friends-v1.0.16.zip)**
+**[Download the full Windows meter (TL-Meter-Friends-v1.0.17.zip)](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/download/v1.0.17/TL-Meter-Friends-v1.0.17.zip)**
 
 For your first install, download the **Friends ZIP** above. `meter-update.zip` updates an existing installation. The GitHub source archives do not contain the ready-to-run meter.
 
-## What's new in v1.0.16
+## What's new in v1.0.17
 
-- New Solo profiles enable **Party-wide auto-start / stop** by default. A verified teammate can start recording with the first qualifying hit while the Solo profile is active. Existing profiles keep their saved settings.
-- Before a pull, the overlay shows whether it is checking the roster, waiting for your hit, or ready for a verified teammate.
+- Separate background and whole-overlay opacity sliders, five new colors, and refreshed toolbar and menus.
+- Fight History shows verified roster counts and partial capture indicators. Member skills can group repeated skills by name and expand to show each ID.
+- Cleaner target names, improved skill labels and icons, and an overlay that stays on screen as it grows.
 
-[Read the v1.0.16 release notes](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/tag/v1.0.16) · [Find the latest release](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/latest)
+[Read the v1.0.17 release notes](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/tag/v1.0.17) · [Find the latest release](https://github.com/catcaty101/tnl-dps-meter-by-caty/releases/latest)
 
 ## Overlay screenshots
 
